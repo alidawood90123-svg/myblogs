@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up | Ali’s Journal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Ali’s Journal</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="blogs.html">Blogs</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="form-container">
+    <h2>Create Account</h2>
+    <form onsubmit="return signupUser(event)">
+      <input type="text" id="newuser" placeholder="Choose Username" required />
+      <input type="password" id="newpass" placeholder="Create Password" required />
+      <button type="submit">Sign Up</button>
+      <p class="small">Already have an account? <a href="login.html">Sign In</a></p>
+    </form>
+  </div>
+
+  <script>
+    function signupUser(event) {
+      event.preventDefault();
+      const newUser = document.getElementById("newuser").value;
+      const newPass = document.getElementById("newpass").value;
+      alert(Welcome ${newUser}! Account created successfully.);
+      window.location.href = "login.html";
+    }
+  </script>
+</body>
+</html>

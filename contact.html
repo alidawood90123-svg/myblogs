@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Ali’s Journal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 🧭 Navbar -->
+  <nav class="navbar">
+    <div class="logo">Ali’s Journal</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="blogs.html">Blogs</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="auth-links">
+      <a href="login.html" class="btn">Sign In</a>
+      <a href="signup.html" class="btn-outline">Sign Up</a>
+    </div>
+  </nav>
+
+  <!-- 📬 Contact Section -->
+  <section class="contact-section">
+    <h2>Contact Me</h2>
+    <p>Have a question, suggestion, or want to collaborate? I’d love to hear from you.</p>
+
+    <div class="contact-grid">
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <p><strong>Email:</strong> <a href="mailto:alidawood90123@gmail.com">alidawood90123@gmail.com</a></p>
+        <p><strong>Phone:</strong> 0313-6146346</p>
+        <p><strong>Address:</strong> Etihad Town, Raiwind Road, Lahore, Pakistan</p>
+      </div>
+
+      <!-- Contact Form -->
+      <form class="contact-form" onsubmit="return sendMessage(event)">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" rows="5" placeholder="Your Message..." required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Ali Dawood | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Temporary message alert system
+    function sendMessage(event) {
+      event.preventDefault();
+      alert("Thank you for reaching out! Your message has been recorded.");
+      document.querySelector(".contact-form").reset();
+    }
+  </script>
+
+</body>
+</html>
